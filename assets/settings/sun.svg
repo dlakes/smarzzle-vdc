@@ -1,0 +1,49 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_1179_809)" filter="url(#filter0_d_1179_809)">
+<path d="M16 17C18.7614 17 21 14.7614 21 12C21 9.23858 18.7614 7 16 7C13.2386 7 11 9.23858 11 12C11 14.7614 13.2386 17 16 17Z" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16 1V3" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16 21V23" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8.2207 4.22021L9.6407 5.64021" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22.3594 18.3599L23.7794 19.7799" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M5 12H7" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M25 12H27" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8.2207 19.7799L9.6407 18.3599" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22.3594 5.64021L23.7794 4.22021" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+<g clip-path="url(#clip1_1179_809)">
+<rect x="-29" y="-529" width="412" height="869" rx="16" fill="white"/>
+<rect x="-29" y="-384" width="412" height="628" fill="#446BD0" fill-opacity="0.01"/>
+</g>
+<g clip-path="url(#clip2_1179_809)">
+<path d="M16 17C18.7614 17 21 14.7614 21 12C21 9.23858 18.7614 7 16 7C13.2386 7 11 9.23858 11 12C11 14.7614 13.2386 17 16 17Z" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16 1V3" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M16 21V23" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8.2207 4.22021L9.6407 5.64021" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22.3594 18.3599L23.7794 19.7799" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M5 12H7" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M25 12H27" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8.2207 19.7799L9.6407 18.3599" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22.3594 5.64021L23.7794 4.22021" stroke="black" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_1179_809" x="0" y="0" width="32" height="32" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1179_809"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1179_809" result="shape"/>
+</filter>
+<clipPath id="clip0_1179_809">
+<rect width="24" height="24" fill="white" transform="translate(4)"/>
+</clipPath>
+<clipPath id="clip1_1179_809">
+<rect x="-29" y="-529" width="412" height="869" rx="16" fill="white"/>
+</clipPath>
+<clipPath id="clip2_1179_809">
+<rect width="24" height="24" fill="white" transform="translate(4)"/>
+</clipPath>
+</defs>
+</svg>

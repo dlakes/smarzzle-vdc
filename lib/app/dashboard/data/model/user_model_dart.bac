@@ -1,0 +1,175 @@
+// To parse this JSON data, use
+//
+//     final userModel = userModelFromJson(jsonString);
+
+import 'dart:convert';
+
+// Function to convert JSON string to UserModel
+UserModel userModelFromJson(String str) => UserModel.fromJson(json.decode(str));
+
+// Function to convert UserModel to JSON string
+String userModelToJson(UserModel data) => json.encode(data.toJson());
+
+class UserModel {
+    final User? user;
+
+    UserModel({
+        this.user,
+    });
+
+    UserModel copyWith({
+        User? user,
+    }) =>
+        UserModel(
+            user: user ?? this.user,
+        );
+
+    // Factory constructor to create UserModel from JSON
+    factory UserModel.fromJson(Map<String, dynamic> json) => UserModel(
+        user: json["user"] == null ? null : User.fromJson(json["user"]),
+    );
+
+    // Method to convert UserModel to JSON
+    Map<String, dynamic> toJson() => {
+        "user": user?.toJson(),
+    };
+}
+
+class User {
+    final int? id;
+    final String? firstname;
+    final String? lastname;
+    final String? email;
+    final dynamic phoneNumber;
+    final String? country;
+    final String? address;
+    final String? state;
+    final bool? hasCompletedKyc;
+    final String? uuid;
+    final String? username;
+    final String? dob;
+    final String? postalCode;
+    final String? isVerified;
+    final String? bvn;
+    final String? nin;
+    final bool? isBvnVerified;
+    final bool? isNinVerified;
+    final String? createdAt;
+    final String? wallet;
+
+    User({
+        this.id,
+        this.firstname,
+        this.lastname,
+        this.email,
+        this.phoneNumber,
+        this.country,
+        this.address,
+        this.state,
+        this.hasCompletedKyc,
+        this.uuid,
+        this.username,
+        this.dob,
+        this.postalCode,
+        this.isVerified,
+        this.bvn,
+        this.nin,
+        this.isBvnVerified,
+        this.isNinVerified,
+        this.createdAt,
+        this.wallet,
+    });
+
+    User copyWith({
+        int? id,
+        String? firstname,
+        String? lastname,
+        String? email,
+        dynamic phoneNumber,
+        String? country,
+        String? address,
+        String? state,
+        bool? hasCompletedKyc,
+        String? uuid,
+        String? username,
+        String? dob,
+        String? postalCode,
+        String? isVerified,
+        String? bvn,
+        String? nin,
+        bool? isBvnVerified,
+        bool? isNinVerified,
+        String? createdAt,
+        String? wallet,
+    }) =>
+        User(
+            id: id ?? this.id,
+            firstname: firstname ?? this.firstname,
+            lastname: lastname ?? this.lastname,
+            email: email ?? this.email,
+            phoneNumber: phoneNumber ?? this.phoneNumber,
+            country: country ?? this.country,
+            address: address ?? this.address,
+            state: state ?? this.state,
+            hasCompletedKyc: hasCompletedKyc ?? this.hasCompletedKyc,
+            uuid: uuid ?? this.uuid,
+            username: username ?? this.username,
+            dob: dob ?? this.dob,
+            postalCode: postalCode ?? this.postalCode,
+            isVerified: isVerified ?? this.isVerified,
+            bvn: bvn ?? this.bvn,
+            nin: nin ?? this.nin,
+            isBvnVerified: isBvnVerified ?? this.isBvnVerified,
+            isNinVerified: isNinVerified ?? this.isNinVerified,
+            createdAt: createdAt ?? this.createdAt,
+            wallet: createdAt ?? this.wallet,
+        );
+
+    // Factory constructor to create User from JSON
+    factory User.fromJson(Map<String, dynamic> json) => User(
+        id: json["id"],
+        firstname: json["firstname"],
+        lastname: json["lastname"],
+        email: json["email"],
+        phoneNumber: json["phone_number"],
+        country: json["country"],
+        address: json["address"],
+        state: json["state"],
+        hasCompletedKyc: json["hasCompletedKYC"],
+        uuid: json["uuid"],
+        username: json["username"],
+        dob: json["dob"],
+        postalCode: json["postalCode"],
+        isVerified: json["isVerified"],
+        bvn: json["bvn"],
+        nin: json["nin"],
+        isBvnVerified: json["isBvnVerified"],
+        isNinVerified: json["isNinVerified"],
+        createdAt: json["createdAt"],
+        wallet: json["wallet"],
+    );
+
+    // Method to convert User to JSON
+    Map<String, dynamic> toJson() => {
+        "id": id,
+        "firstname": firstname,
+        "lastname": lastname,
+        "email": email,
+        "phone_number": phoneNumber,
+        "country": country,
+        "address": address,
+        "state": state,
+        "hasCompletedKYC": hasCompletedKyc,
+        "uuid": uuid,
+        "username": username,
+        "dob": dob,
+        "postalCode": postalCode,
+        "isVerified": isVerified,
+        "bvn": bvn,
+        "nin": nin,
+        "isBvnVerified": isBvnVerified,
+        "isNinVerified": isNinVerified,
+        "createdAt": createdAt,
+        "wallet": wallet,
+    };
+}
